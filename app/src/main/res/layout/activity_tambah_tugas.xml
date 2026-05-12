@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/bg_dark">
+
+    <TextView
+        android:id="@+id/tvJudulHalaman"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tambah Tugas"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_white"
+        android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/etTanggal"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Pilih Tanggal Jatuh Tempo"
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_white"
+        android:focusable="false"
+        android:clickable="true"
+        android:inputType="none"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:backgroundTint="@color/accent_gold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/etJudulTugas"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Judul Tugas"
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_white"
+        android:inputType="text"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:backgroundTint="@color/accent_gold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/etDeskripsiTugas"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="Detail / Deskripsi..."
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_white"
+        android:inputType="textMultiLine"
+        android:lines="4"
+        android:gravity="top|start"
+        android:padding="16dp"
+        android:backgroundTint="@color/accent_gold"
+        android:layout_marginBottom="32dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSimpan"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Simpan Tugas"
+        android:textColor="@color/bg_dark"
+        app:backgroundTint="@color/accent_gold"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnKembali"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Kembali"
+        android:textColor="@color/text_gray"
+        app:strokeColor="@color/text_gray"
+        app:cornerRadius="12dp"/>
+
+</LinearLayout>
